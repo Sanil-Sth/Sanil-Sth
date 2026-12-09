@@ -44,7 +44,7 @@ I am a **3rd Year B.Sc. CSIT** student at **St. Xavier's College, Maitighar**, w
 
   <img height="170" src="https://streak-stats.demolab.com?user=Sanil-Sth&theme=dark&background=000000&border=333333&stroke=333333&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=aaaaaa&dates=777777" alt="Streak stats" />
 
-   <br><br>
+   <br>
 
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sanil-Sth&theme=github_dark" alt="Profile details" />
 

@@ -33,7 +33,7 @@ I am a **3rd Year B.Sc. CSIT** student at **St. Xavier's College, Maitighar**, w
 </p>
 
 **Areas of Interest:**
-`FullStack Development` • `Machine Learning` • `Computer Vision` • `Neural Networks` • `UI Design`
+`FullStack Development` • `Machine Learning` • `Computer Vision` • `Neural Networks` • `Agentic AI`• `UI Design`
 
 ---
 

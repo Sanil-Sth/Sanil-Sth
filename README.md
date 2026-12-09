@@ -4,9 +4,8 @@
     <source media="(prefers-color-scheme: light)" srcset="assets/name-dark.png">
     <img src="assets/name-light.png" alt="Sanil Sthapit in Ranjana script" width="380">
   </picture>
-  <h3>Sanil Sthapit</h3>
-  <p>B.Sc. CSIT | Tech Enthusiast </p>
-</div>
+  <h3>Tech Enthusiast</h3>
+  </div>
 
 I am a **3rd Year B.Sc. CSIT** student at **St. Xavier's College, Maitighar**, where I also completed my high school education. I am passionate about bridging the gap between rigorous Data Algorithms and visual creativity through UI and Frontend Design making interfaces that are both intelligent and beautiful.
 

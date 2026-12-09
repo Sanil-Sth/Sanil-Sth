@@ -39,8 +39,7 @@ I am a **3rd Year B.Sc. CSIT** student at **St. Xavier's College, Maitighar**, w
   
   <img height="170" src="https://streak-stats.demolab.com?user=Sanil-Sth&theme=dark&background=000000&border=333333&stroke=333333&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=aaaaaa&dates=777777" alt="streak stats" />
  
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sanil-Sth&show_icons=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=333333" alt="github stats" />
+ <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Sanil-Sth&show_icons=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff&border_color=333333" alt="github stats" />
   <br><br>
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sanil-Sth&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true" width="100%" alt="activity graph" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sanil-Sth&theme=github_dark" alt="profile details" />
 </div>
